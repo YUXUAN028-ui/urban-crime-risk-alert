@@ -1,0 +1,120 @@
+{
+  "split_date": "2025-08-07",
+  "rows": {
+    "train": 359744,
+    "test": 90552
+  },
+  "count_prediction": {
+    "baseline_lag7": {
+      "mae": 0.9919272903966782,
+      "rmse": 1.5416909917541881
+    },
+    "baseline_rolling28": {
+      "mae": 0.7965608553254325,
+      "rmse": 1.1220259949723688
+    },
+    "hist_gradient_boosting_poisson": {
+      "mae": 0.7829695806651229,
+      "rmse": 1.096385961806636
+    }
+  },
+  "high_risk_prediction": {
+    "threshold": 2.0,
+    "average_precision": 0.653165763165019,
+    "precision": 0.6804184373978425,
+    "recall": 0.4480561415593921,
+    "f1": 0.5403146254088573,
+    "top_10pct_predicted_windows_incident_capture": 0.3064457933610663
+  },
+  "top_crime_type_prediction": {
+    "classes": [
+      "ASSAULT",
+      "BATTERY",
+      "BURGLARY",
+      "CRIMINAL DAMAGE",
+      "CRIMINAL TRESPASS",
+      "DECEPTIVE PRACTICE",
+      "MOTOR VEHICLE THEFT",
+      "OTHER OFFENSE",
+      "ROBBERY",
+      "THEFT"
+    ],
+    "accuracy": 0.18706383358230586,
+    "macro_f1": 0.15312696259934971,
+    "classification_report": {
+      "ASSAULT": {
+        "precision": 0.22779635823114083,
+        "recall": 0.28033536585365854,
+        "f1-score": 0.2513496890589763,
+        "support": 6560.0
+      },
+      "BATTERY": {
+        "precision": 0.38803418803418804,
+        "recall": 0.12059500619798123,
+        "f1-score": 0.18400432315590382,
+        "support": 11294.0
+      },
+      "BURGLARY": {
+        "precision": 0.11973055193394176,
+        "recall": 0.20784609581290078,
+        "f1-score": 0.15193712946367022,
+        "support": 2651.0
+      },
+      "CRIMINAL DAMAGE": {
+        "precision": 0.19575596816976126,
+        "recall": 0.06511381683430387,
+        "f1-score": 0.09772245762711865,
+        "support": 5667.0
+      },
+      "CRIMINAL TRESPASS": {
+        "precision": 0.0377643504531722,
+        "recall": 0.07122507122507123,
+        "f1-score": 0.049358341559723594,
+        "support": 1053.0
+      },
+      "DECEPTIVE PRACTICE": {
+        "precision": 0.13037061331584127,
+        "recall": 0.2967525195968645,
+        "f1-score": 0.18115529224108465,
+        "support": 2679.0
+      },
+      "MOTOR VEHICLE THEFT": {
+        "precision": 0.11810133735166697,
+        "recall": 0.19606003752345216,
+        "f1-score": 0.1474080169272364,
+        "support": 3198.0
+      },
+      "OTHER OFFENSE": {
+        "precision": 0.08863636363636364,
+        "recall": 0.11795841209829867,
+        "f1-score": 0.10121654501216545,
+        "support": 2645.0
+      },
+      "ROBBERY": {
+        "precision": 0.028237307472903594,
+        "recall": 0.13674033149171272,
+        "f1-score": 0.04680851063829787,
+        "support": 724.0
+      },
+      "THEFT": {
+        "precision": 0.3711097139264382,
+        "recall": 0.2817422434367542,
+        "f1-score": 0.3203093203093203,
+        "support": 8380.0
+      },
+      "accuracy": 0.18706383358230586,
+      "macro avg": {
+        "precision": 0.17055367525254178,
+        "recall": 0.1774368900070998,
+        "f1-score": 0.15312696259934971,
+        "support": 44851.0
+      },
+      "weighted avg": {
+        "precision": 0.25495663865983803,
+        "recall": 0.18706383358230586,
+        "f1-score": 0.19348680543782082,
+        "support": 44851.0
+      }
+    }
+  }
+}

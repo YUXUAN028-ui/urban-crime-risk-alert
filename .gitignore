@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local data and model artifacts
+data/raw/
+data/processed/
+models/
+
+# Keep lightweight report outputs in Git
+!reports/
+reports/*
+!reports/metrics.json
+!reports/feature_importance.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Streamlit local state
+.streamlit/secrets.toml
